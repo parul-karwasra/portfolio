@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=    , initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/d5559d38a7.js" crossorigin="anonymous"></script>
+    <style>
+        /* * {
+            border: solid wheat;
+        } */
+
+        .main {
+            border: 2px solid;
+            height: 440px;
+            width: 100%;
+
+            background-color: black;
+
+        }
+
+
+        .h1 {
+            /* font-family: "Playwrite AU NSW", cursive; */
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            padding-left: 30px;
+            color: white;
+
+            padding-bottom: 20px;
+            opacity: .8;
+            font-size: 20px;
+        }
+
+        /* .hr {
+            width: 100px;
+            color: white;
+            text-align: left;
+
+            align-content: start;
+        } */
+
+
+        .h2 {
+            font-size: 20px;
+            padding-left: 30px;
+            color: white;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .creative {
+            font-size: 100px;
+            color: rgb(128, 250, 128);
+            line-height: 20px;
+            width: 80%;
+            position: relative;
+            left: 100px;
+
+        }
+
+        .developer {
+            font-size: 100px;
+            position: relative;
+            right: 200px;
+            top: 100px;
+            font-family: cursive;
+            color: white;
+
+        }
+
+        .about-parah {
+            color: rgb(23, 232, 170);
+            width: 100%;
+            position: relative;
+            top: 100px;
+            left: 40px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            width: 600px;
+        }
+
+        .image1 {
+            height: 330px;
+            border-radius: 16px;
+            width: 200px;
+            position: relative;
+            left: 1000px;
+            bottom: 240px;
+            box-sizing: border-box;
+            border: 6px double white;
+
+        }
+
+        .about-main {
+            background-color: black;
+            height: 400px;
+            width: 100%;
+            border: 1px solid white;
+            background-image: url(/images-portfolio/Vector.png);
+        }
+
+
+        .about-head {
+            font-size: 70px;
+            color: #caf825;
+            padding-left: 30px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .about-text {
+            color: #bd9ce8;
+            width: 700px;
+            font-size: 25px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            padding-left: 30px;
+
+        }
+
+        .img2 {
+            height: 300px;
+            width: 400px;
+            position: relative;
+            left: 800px;
+            bottom: 250px;
+        }
+
+        .service {
+            background-color: black;
+            height: 600px;
+            width: 100%;
+            border: 1px solid white;
+            background-image: url(/images-portfolio/Vector.png);
+        }
+
+        .service-head {
+            font-size: 50px;
+            color: darksalmon;
+            background-image: url(/images-portfolio/color-palette-4394.png);
+            background-clip: text;
+            color: transparent;
+            position: relative;
+            left: 50px;
+            width: 300px;
+        }
+
+        .service1 {
+            border: 1px solid gray;
+            height: 150px;
+            width: 400px;
+            position: relative;
+            left: 150px;
+            border-radius: 20px;
+
+
+        }
+
+        .service-text1 {
+            font-size: 30px;
+            color: white;
+            position: relative;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            left: 20px;
+            bottom: 10px;
+            width: 200px;
+        }
+
+
+
+        .service-text2 {
+            color: wheat;
+            font-size: 16px;
+            text-align: center;
+            padding-left: 9px;
+            padding-right: 9px;
+            position: relative;
+            bottom: 20px;
+        }
+
+        .service-main2 {
+            border: 1px solid gray;
+            height: 150px;
+            width: 400px;
+            position: relative;
+            top: 20px;
+            border-radius: 20px;
+            left: 500px;
+        }
+
+        .service-text3 {
+            color: wheat;
+            font-size: 16px;
+            text-align: center;
+
+        }
+
+        /* 4 */
+
+        .skills {
+            background-color: black;
+            height: 500px;
+        }
+
+        .skils-head {
+            font-size: 70px;
+            color: darksalmon;
+            background-image: url(/images-portfolio/color2.jpeg);
+            background-clip: text;
+            color: transparent;
+            position: relative;
+            left: 50px;
+            width: 300px;
+        }
+
+        .skills-part1 {
+            height: 350px;
+            width: 400px;
+            position: relative;
+            left: 200px;
+            background-color: #eccf93;
+            color: black;
+
+        }
+
+        .skills-part2 {
+            height: 350px;
+            width: 400px;
+            position: relative;
+            left: 800px;
+            bottom: 370px;
+            background-color: #eccf93;
+            color: black;
+        }
+
+        .html {
+            font-size: 40px;
+            color: black;
+            text-align: center;
+            font-family: "Playwrite AU NSW", cursive;
+
+        }
+
+        .skill-one {
+            font-size: 30px;
+            color: black;
+            padding-left: 30px;
+            font-family: "DynaPuff", system-ui;
+        }
+
+        /* 5 */
+
+        .project {
+            background-color: black;
+            /* height: 400px;
+            width: 100%; */
+        }
+
+        .project-main {
+            height: 370px;
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            gap: 80px;
+
+        }
+
+        .project-chess {
+            height: 300px;
+            width: 300px;
+            border: 2px solid sandybrown;
+            position: relative;
+            top: 20px;
+        }
+
+        .chess-img {
+            height: 250px;
+            width: 260px;
+            box-sizing: border-box;
+            overflow: hidden;
+            transform: translate(20px);
+            padding-top: 10px;
+
+        }
+
+        .project-text {
+            color: rgb(209, 219, 5);
+            font-size: 40px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            position: relative;
+            bottom: 30px;
+            text-align: center;
+        }
+
+        .text-pt {
+            color: white;
+            font-size: 40px;
+            text-align: center;
+            position: relative;
+            bottom: 30px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+
+        .project-ludo {
+            height: 300px;
+            width: 300px;
+            border: 2px solid sandybrown;
+            position: relative;
+            top: 20px;
+        }
+
+        .pt-img {
+            height: 250px;
+            width: 320px;
+            box-sizing: border-box;
+            overflow: hidden;
+            transform: translate(20px);
+            padding-top: 10px;
+
+
+        }
+
+        .project-perodic {
+            height: 300px;
+            width: 350px;
+            border: 2px solid sandybrown;
+            position: relative;
+            top: 20px;
+        }
+
+        /* 6 */
+
+        .contact {
+            background-color: black;
+            height: 600px;
+            display: flex;
+            gap: 150px;
+            width: 100%;
+        }
+
+        .contact-div1 {
+            height: 500px;
+            width: 400px;
+            /* border: 2px solid #caf825; */
+            position: relative;
+            left: 150px;
+            top: 70px;
+        }
+
+        .text-one {
+            width: 380px;
+            color: #BCC7A6;
+            text-align: center;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-weight: 900;
+            font-size: 36px;
+        }
+
+        .text-two {
+            color: rgb(147, 192, 229);
+            width: 370px;
+            text-align: center;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-weight: 900;
+            font-size: 40px;
+        }
+
+        .text-three {
+            color: white;
+            width: 370px;
+            text-align: center;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-weight: 900;
+            position: relative;
+            right: 100px;
+
+        }
+
+        .link {
+            color: white;
+            font-size: 27px;
+            padding-left: 20px;
+        }
+
+        .icon {
+            font-size: 50px;
+            padding: 20px;
+        }
+
+        .form {
+            height: 500px;
+            width: 400px;
+            /* border: 2px solid #10c66e; */
+            position: relative;
+            left: 150px;
+            top: 70px;
+        }
+
+        .name-form{
+            color: white;
+            font-size: 30px;
+            position: relative;
+            top: 50px;
+            left: 40px;
+         font-family:Arial, Helvetica, sans-serif;
+    
+        }
+
+        .name-label{
+            color: white;
+            font-size: 20px;
+            position: relative;
+            top: 50px;
+            left: 40px;
+            color: black;
+            background-color: #BCC7A6; 
+            border-radius: 10px;
+              margin-top: 20px;
+        }
+
+        .Email-form{
+            color: white;
+            font-size: 30px;
+            position: relative;
+            top: 130px;
+      right: 220px;
+         font-family:Arial, Helvetica, sans-serif; 
+        }
+
+        .email-label{
+  color: white;
+            font-size: 20px;
+            position: relative;
+            top: 130px;
+            left: 40px;
+            color: black;
+            background-color: #BCC7A6; 
+            border-radius: 10px;
+            height: 50px;
+            margin-top: 20px;
+        }
+
+        .msg-form{
+             color: white;
+            font-size: 30px;
+            position: relative;
+            top: 200px;
+      right: 220px;
+         font-family:Arial, Helvetica, sans-serif; 
+        }
+
+        .msg-label{
+         color: white;
+            font-size: 20px;
+            position: relative;
+            top: 180px;
+            left: 40px;
+            color: black;
+            background-color: #BCC7A6; 
+            border-radius: 10px;
+            height: 80px;
+            margin-top: 20px;     
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 1 -->
+    <div class="main">
+
+        <h1 class="h1"> A Designing World! </h1>
+        <!-- <hr class="hr"> -->
+        <h2 class="h2"> Hii, <i class="fa-solid fa-hand" style="color: #f0f2f4;"></i> I'm Parul Karwasra</h2>
+        <h1 class="creative">A Creative <span class="developer">Developer </span></h1>
+        <h2 class="about-parah">✨ I am a web developer with a pasion for creating beautiful and responsive websites.
+        </h2>
+
+        <img class="image1" src="/images-portfolio/me7.jpeg" alt="">
+    </div>
+
+    <!-- 2 -->
+
+    <div class="about-main">
+
+        <h1 class="about-head"> A Little About Me:</h1>
+        <h1 class="about-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo eum repellendus, quam
+            doloribus sed magnam quasi architecto omnis. Cum officia vero eius iure assumenda iusto doloremque mollitia
+            autem nesciunt quia.</h1>
+        <img class="img2" src="/images-portfolio/website-development-banner_.avif" alt="">
+
+    </div> 
+
+    <!-- 3 -->
+
+    <div class="service">
+
+        <h1 class="service-head">My Services</h1>
+
+        <div class="service1">
+            <h1 class="service-text1">Website Development</h1>
+            <h1 class="service-text2">I create a websites based on your ready-made design. I will make it look great and
+                work smoothly on many device. </h1>
+        </div>
+
+        <div class="service-main2">
+            <h1 class="service-text1"> Web Design </h1>
+            <h1 class="service-text3"> I can design your website from scratch. I create modern,simple, and user-friendly
+                design that match your brand and goals. </h1>
+
+        </div>
+
+        <!-- 4 -->
+        <div class="skills">
+
+            <h1 class="skils-head">Skills</h1>
+            <div class="skills-part1">
+                <h1 class="html">HTML</h1>
+                <ul>
+                    <li class="skill-one">Map Tag</li>
+                    <li class="skill-one">Table</li>
+                    <li class="skill-one">List</li>
+                    <li class="skill-one">Text formatting</li>
+                    <li class="skill-one">Attributes</li>
+                    <li class="skill-one">Iframe</li>
+
+                </ul>
+
+            </div>
+
+            <div class="skills-part2">
+                <h1 class="html">CSS</h1>
+                <ul>
+                    <li class="skill-one">Tranisition</li>
+                    <li class="skill-one">Animation</li>
+                    <li class="skill-one">Media queries</li>
+                    <li class="skill-one">Transform</li>
+                    <li class="skill-one">Grid</li>
+                    <li class="skill-one">Flex-box</li>
+                </ul>
+            </div>
+        </div>
+
+
+        <!-- 5 -->
+        <div class="project">
+
+            <div class="project-main">
+                <div class="project-chess">
+                    <img class="chess-img" src="/images-portfolio/chess.png" alt="">
+                    <h1 class="project-text"> CHESS</h1>
+
+                </div>
+                <div class="project-ludo">
+                    <img class="chess-img" src="/images-portfolio/ludo.png" alt="">
+                    <h1 class="project-text">LUDO</h1>
+                </div>
+                <div class="project-perodic">
+                    <img class="pt-img" src="/images-portfolio/pt.png" alt="">
+                    <h1 class="text-pt">PERODIC TABLE</h1>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="contact">
+
+            <div class=" contact-div1">
+                <h1 CLASS="text-one">DO YOU HAVE A PROJECT TO DISCUSS?</h1>
+                <h1 class="text-two">Get in Touch <i class="fa-solid fa-message" style="color: #fafafa;"></i></h1>
+
+                <h1 class="text-three">Contact:</h1>
+                <a class="link" href="https://mail.google.com/mail/u/0/#inbox">karwasraparul95@gmail.com <i
+                        class="fa-solid fa-envelope" style="color: #f1f2f3;"></i></a>
+                <h2 class="text-three">Social Media:</h2>
+                <a class="icon" href="https://in.linkedin.com/"><i class="fa-brands fa-linkedin"
+                        style="color: #fcfcfc;"></i></a>
+                <a class="icon" href="https://www.instagram.com/"><i class="fa-brands fa-instagram"
+                        style="color: #fcfcfc;"></i></a>
+                <a class="icon" href="https://www.facebook.com/"><i class="fa-brands fa-facebook"
+                        style="color: #fcfcfc;"></i></a>
+                <a class="icon" href=""><i class="fa-brands fa-twitter" style="color: #efeff1;"></i></a>
+            </div>
+
+            <div class="form">
+
+                    <label for="" class="name-form" >NAME:</label><br>
+                    <input class="name-label" type="text" placeholder="enter your name "> 
+
+ <label for="" class="Email-form" >Email:</label><br>
+                    <input class="email-label" type="text" placeholder="enter your email "> 
+
+ <label for="" class="msg-form" >Message:</label><br>
+                    <input class="msg-label" type="text" placeholder="enter your message "> 
+
+
+
+            </div>
+
+
+        </div>
+</body>
+
+</html>
